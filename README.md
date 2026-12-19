@@ -60,7 +60,7 @@ An AI and IoT-based smart checkout solution featuring:
 - Quality-based pricing.
 - Automated checkout and billing.
 
-### 3. Personal To-Do Application
+### 3. ProgressHub
 A task management application with user authentication and task tracking.
 
 ---
