@@ -67,8 +67,8 @@ A task management application with user authentication and task tracking.
 
 ## 🏆 Achievements
 
-- 🥇 Department Topper – Information Technology (Second Year).
-- 🏅 Second Prize – IDEA FORGE Inter-Department Competition.
+- 🥇 Department Topper – Information Technology (Second Year & 5sem).
+-
 
 ---
 
